@@ -13,3 +13,5 @@ Gemfile.lock
 .ruby-gemset
 .ruby-version
 .byebug_history
+config.bat
+node_modules
